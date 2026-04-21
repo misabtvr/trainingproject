@@ -1,0 +1,21 @@
+Alex Johnson
+Email: alex.johnson@example.com
+Phone: +1-555-0101
+
+Professional Summary
+Python developer with 4 years of experience building backend APIs and ML-enabled services.
+
+Skills
+Python, FastAPI, SQL, Docker, AWS, Git, NLP, Machine Learning, Streamlit
+
+Experience
+Software Engineer at NovaLabs (2022-Present)
+- Built FastAPI microservices for candidate analytics platform.
+- Designed ML feature extraction pipeline for resume parsing.
+
+Associate Engineer at DataForge (2020-2022)
+- Developed REST APIs and SQL models for hiring workflow products.
+
+Projects
+- Resume Intelligence Engine: Built end-to-end parser and ranking system.
+- Interview Copilot: Generated interview question suggestions from candidate profiles.

@@ -1,0 +1,14 @@
+We are hiring a Python AI Engineer to build intelligent hiring assistants.
+
+Requirements:
+- 3+ years of software development experience
+- Strong Python and FastAPI skills
+- Experience with LangGraph or LangChain
+- Knowledge of vector databases (ChromaDB or FAISS)
+- Hands-on with machine learning and NLP
+- Familiarity with Docker and AWS
+
+Responsibilities:
+- Build production APIs
+- Integrate embeddings and semantic search
+- Design interview intelligence workflows
