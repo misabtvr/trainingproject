@@ -1,0 +1,2 @@
+# trainingproject
+AI Hiring Assist
