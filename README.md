@@ -302,4 +302,3 @@ From UI:
   - initial model download may take time
 - If unsupported resume type:
   - use `pdf`, `docx`, `doc`, or `txt`
-
